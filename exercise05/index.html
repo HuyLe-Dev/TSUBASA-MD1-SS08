@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">
+        <img src="./logo.png" alt="logo" />
+      </div>
+      <nav>
+        <ul>
+          <li class="list-item-1">
+            <span>USD</span>
+            <img src="./logo-america.jpg" alt="" />
+          </li>
+          <li class="list-item-2">
+            <img src="./notification.png" alt="notification" />
+          </li>
+          <li class="list-item-3">
+            <img src="./man.png" alt="avatar" />
+            <span>MINHUY</span>
+            <i class="fa-solid fa-caret-down"></i>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <section class="banner">
+      <ul>
+        <div class="ul-item">
+          <li>Home</li>
+          <i class="fa-solid fa-angle-right"></i>
+        </div>
+        <div class="ul-item">
+          <li>Hotel list</li>
+          <i class="fa-solid fa-angle-right"></i>
+        </div>
+        <div class="ul-item">
+          <li>Hotel details</li>
+          <i class="fa-solid fa-angle-right"></i>
+        </div>
+        <li>Confirm and pay</li>
+      </ul>
+    </section>
+    <div class="container">
+      <div class="left-container">
+        <main class="booking-details">
+          <h1>Confirm your Book</h1>
+          <hr />
+
+          <section class="tour-info">
+            <h2>Your tour</h2>
+            <div class="info-box">
+              <div class="info-item">
+                <div>
+                  <span>Date</span>
+                  <strong>June 27 - 30, 2020</strong>
+                </div>
+                <button class="icon-btn">✏️</button>
+              </div>
+              <div class="info-item">
+                <div>
+                  <span>Traveller</span>
+                  <strong>1 Passenger</strong>
+                </div>
+                <button class="icon-btn">✏️</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="payment-methods">
+            <h2>Credit Cards</h2>
+            <div class="payment-options">
+              <button class="payment-logo">
+                <img src="./mayment card.png" alt="Mastercard" height="20" />
+              </button>
+            </div>
+
+            <div class="card-previews">
+              <div class="card-preview blue">
+                <div class="card-header">
+                  <div class="chip"></div>
+                  <span class="card-menu">⋮</span>
+                </div>
+                <div class="card-number">8948 xxxx xxxx 7894</div>
+                <div class="card-footer">
+                  <span>Holder Name</span>
+                  <img src="./card 1.png" alt="Mastercard" height="30" />
+                </div>
+              </div>
+              <div class="card-preview green">
+                <div class="card-header">
+                  <div class="chip"></div>
+                  <span class="card-menu">⋮</span>
+                </div>
+                <div class="card-number">8948 xxxx xxxx 7894</div>
+                <div class="card-footer">
+                  <span>Holder Name</span>
+                  <img src="./card 2.png" alt="Visa" height="20" />
+                </div>
+              </div>
+            </div>
+
+            <form class="payment-form">
+              <div class="form-group">
+                <label for="card-number">Card Number</label>
+                <div class="select-wrapper">
+                  <select id="card-number">
+                    <option>5884 6241 4444 3333</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="expiry-date">Expiry Date</label>
+                  <input type="text" id="expiry-date" placeholder="MM / YY" />
+                </div>
+                <div class="form-group">
+                  <label for="cvc">CVC/CVV</label>
+                  <input type="password" id="cvc" placeholder="****" />
+                </div>
+              </div>
+              <div class="form-check">
+                <input type="checkbox" id="save-card" checked />
+                <label for="save-card">Save Card</label>
+              </div>
+              <button type="submit" class="confirm-btn">
+                Confirm and reserve
+              </button>
+            </form>
+          </section>
+        </main>
+      </div>
+      <div class="right-container">
+        <div class="summary">
+          <div class="summary-card">
+            <h2>Switzerland Hotels and Places to Stay</h2>
+            <div class="reviews">
+              <span class="star">⭐</span> 4.8 (122 reviews)
+            </div>
+            <img
+              src="./house.png"
+              alt="Hotel in Switzerland"
+              class="hotel-image"
+            />
+            <p class="room-info">1 bedroom + 1 private room</p>
+
+            <div class="date-details">
+              <div class="check-in">
+                <span>Check in</span>
+                <strong>June 27, 2020</strong>
+              </div>
+              <div class="check-out">
+                <span>Check out</span>
+                <strong>June 30, 2020</strong>
+              </div>
+            </div>
+
+            <div class="guest-details">
+              <span>Guest</span>
+              <strong>2 guests</strong>
+            </div>
+
+            <h3>Booked details</h3>
+            <ul class="cost-breakdown">
+              <li>
+                <span>$119 * 5nights</span>
+                <strong>$833</strong>
+              </li>
+              <li>
+                <span>Occupancy text and fee</span>
+                <strong>-$125</strong>
+              </li>
+              <li>
+                <span>Service free</span>
+                <strong>$103</strong>
+              </li>
+            </ul>
+
+            <div class="total">
+              <span>Total</span>
+              <strong>$833</strong>
+            </div>
+
+            <a href="#" class="report-link">Report this property</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer class="footer">
+      <div class="background-footer">
+        <img src="./bg.png" alt="" />
+        <div class="subscribe">
+          <div class="text-in-image">
+            <div>
+              <h1>Get our pro offers</h1>
+              <h5>
+                Create a visual identity for your company, and an <br />
+                overall brand
+              </h5>
+            </div>
+          </div>
+          <form class="form-email">
+            <input
+              type="email"
+              class="form-field"
+              placeholder="Enter your email..."
+            />
+            <button type="button">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-container">
+        <div class="footer-about">
+          <div class="footer-logo">
+            <img src="./logo.png" alt="" />
+          </div>
+          <p>
+            This is the team that specializes in making sure in the find it a
+            your interior looks cool
+          </p>
+          <div class="theme-toggle">
+            <button class="theme-toggle-btn active" aria-label="Light mode">
+              ☀️
+            </button>
+            <button class="theme-toggle-btn" aria-label="Dark mode">🌙</button>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Travel Booking</a></li>
+            <li><a href="#">Flight Booking</a></li>
+            <li><a href="#">Car Booking</a></li>
+            <li><a href="#">Fivestar Hotel</a></li>
+            <li><a href="#">Traveling</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Account</a></li>
+            <li><a href="#">Legal</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Terms & Condition</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Business</h4>
+          <ul>
+            <li><a href="#">Success</a></li>
+            <li><a href="#">About Locato</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Information</a></li>
+            <li><a href="#">Travel Guide</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
